@@ -1,0 +1,102 @@
+{
+  "total_chunks": 723,
+  "total_files": 15,
+  "avg_chars_per_chunk": 388.5255878284924,
+  "min_chars_per_chunk": 53,
+  "max_chars_per_chunk": 500,
+  "avg_words_per_chunk": 64.81881051175657,
+  "min_words_per_chunk": 3,
+  "max_words_per_chunk": 98,
+  "files": {
+    "/Users/alamonall/Documents/git/personal/rag/knowledge_base_new/doc_1.md": {
+      "filename": "doc_1.md",
+      "chunks": 30,
+      "total_chars": 12703,
+      "total_words": 2191
+    },
+    "/Users/alamonall/Documents/git/personal/rag/knowledge_base_new/doc_10.md": {
+      "filename": "doc_10.md",
+      "chunks": 56,
+      "total_chars": 19374,
+      "total_words": 3232
+    },
+    "/Users/alamonall/Documents/git/personal/rag/knowledge_base_new/doc_11.md": {
+      "filename": "doc_11.md",
+      "chunks": 1,
+      "total_chars": 128,
+      "total_words": 3
+    },
+    "/Users/alamonall/Documents/git/personal/rag/knowledge_base_new/doc_13.md": {
+      "filename": "doc_13.md",
+      "chunks": 79,
+      "total_chars": 29940,
+      "total_words": 5020
+    },
+    "/Users/alamonall/Documents/git/personal/rag/knowledge_base_new/doc_14.md": {
+      "filename": "doc_14.md",
+      "chunks": 8,
+      "total_chars": 3338,
+      "total_words": 541
+    },
+    "/Users/alamonall/Documents/git/personal/rag/knowledge_base_new/doc_15.md": {
+      "filename": "doc_15.md",
+      "chunks": 25,
+      "total_chars": 9555,
+      "total_words": 1561
+    },
+    "/Users/alamonall/Documents/git/personal/rag/knowledge_base_new/doc_16.md": {
+      "filename": "doc_16.md",
+      "chunks": 97,
+      "total_chars": 36165,
+      "total_words": 6052
+    },
+    "/Users/alamonall/Documents/git/personal/rag/knowledge_base_new/doc_2.md": {
+      "filename": "doc_2.md",
+      "chunks": 27,
+      "total_chars": 11692,
+      "total_words": 1936
+    },
+    "/Users/alamonall/Documents/git/personal/rag/knowledge_base_new/doc_3.md": {
+      "filename": "doc_3.md",
+      "chunks": 29,
+      "total_chars": 12164,
+      "total_words": 2063
+    },
+    "/Users/alamonall/Documents/git/personal/rag/knowledge_base_new/doc_4.md": {
+      "filename": "doc_4.md",
+      "chunks": 14,
+      "total_chars": 5587,
+      "total_words": 927
+    },
+    "/Users/alamonall/Documents/git/personal/rag/knowledge_base_new/doc_5.md": {
+      "filename": "doc_5.md",
+      "chunks": 22,
+      "total_chars": 7358,
+      "total_words": 1197
+    },
+    "/Users/alamonall/Documents/git/personal/rag/knowledge_base_new/doc_6.md": {
+      "filename": "doc_6.md",
+      "chunks": 41,
+      "total_chars": 16282,
+      "total_words": 2692
+    },
+    "/Users/alamonall/Documents/git/personal/rag/knowledge_base_new/doc_7.md": {
+      "filename": "doc_7.md",
+      "chunks": 149,
+      "total_chars": 59971,
+      "total_words": 10034
+    },
+    "/Users/alamonall/Documents/git/personal/rag/knowledge_base_new/doc_8.md": {
+      "filename": "doc_8.md",
+      "chunks": 71,
+      "total_chars": 27655,
+      "total_words": 4612
+    },
+    "/Users/alamonall/Documents/git/personal/rag/knowledge_base_new/doc_9.md": {
+      "filename": "doc_9.md",
+      "chunks": 74,
+      "total_chars": 28992,
+      "total_words": 4803
+    }
+  }
+}
